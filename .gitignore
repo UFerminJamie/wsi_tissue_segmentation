@@ -1,0 +1,7 @@
+TRIDENT/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.xlsx
+outputs/
+logs/
