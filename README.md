@@ -7,9 +7,7 @@ This codebase uses TRIDENT to segment tissue in nested whole-slide image directo
 From the project directory, clone TRIDENT if it is not already present, then create the `tissue_seg` Conda environment:
 
 ```bash
-if [[ ! -d TRIDENT ]]; then
-  git clone https://github.com/mahmoodlab/trident.git TRIDENT
-fi
+git clone https://github.com/mahmoodlab/trident.git TRIDENT
 cd TRIDENT
 module load conda
 conda create -n tissue_seg python=3.10 pip -y
